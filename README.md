@@ -1,6 +1,6 @@
 # lg-v30-joan-pmos-packages
 
-postmarketOS packages for the **LG V30 (joan, msm8998)** mainline port.
+Nura (postmarketOS) packages for the **LG V30 (joan, msm8998)** mainline port.
 
 Signed-off-by: Lance <Gero3977@gmail.com>
 Assisted-by: Claude-Code:claude-opus-5
@@ -180,7 +180,7 @@ This repository is text-only. The proprietary modem, ADSP, IPA and WLAN
 firmware is hosted separately in
 [`ShapeShifter499/firmware-lge-joan-blobs`](https://github.com/ShapeShifter499/firmware-lge-joan-blobs)
 and fetched by commit-pinned URL, the way TheMuppets, FairBlobs and
-sdm845-mainline host blobs for other postmarketOS devices.
+sdm845-mainline host blobs for other Nura/postmarketOS devices.
 
 Those images are extracted from retail device partitions and are hosted because
 there is nowhere else to fetch them from: they are not in the vendor trees
